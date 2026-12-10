@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BBK Foundation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="text-ink bg-sage">
+
+  <!-- Navbar and hero share ONE background colour -->
+  <div class="bg-sage pb-12">
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="site-header px-6 py-5">
+
+      <a href="index.html">
+        <img src="assets/bbkimages/BBK  Logo Light.png" alt="BBK Foundation logo" class="logo">
+      </a>
+
+      <nav class="desktop-nav font-medium">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="impact.html">Impact</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="desktop-buttons">
+        <a href="index.html#volunteer" class="btn btn-outline">Volunteer</a>
+        <a href="index.html#donate" class="btn btn-solid">Donate</a>
+      </div>
+
+      <button id="menu-btn" class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu px-6 pb-5 font-medium">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="impact.html">Impact</a>
+      <a href="contact.html">Contact</a>
+      <div class="flex gap-3">
+        <a href="index.html#volunteer" class="btn btn-outline">Volunteer</a>
+        <a href="index.html#donate" class="btn btn-solid">Donate</a>
+      </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero px-6">
+
+      <div>
+        <h1 class="hero-title font-serif font-bold">
+          Changing Lives, One Community at a Time
+        </h1>
+        <p class="mt-6 text-lg text-ink/80">
+          This is dummy text. Replace it with a short introduction
+          about BBK Foundation and the people you help.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#donate" class="btn btn-solid">Donate</a>
+          <a href="#volunteer" class="btn btn-outline">Volunteer</a>
+        </div>
+      </div>
+
+      <div>
+        <img src="assets/bbkimages/img1.jpg" alt="BBK Foundation volunteers helping the community" class="hero-img">
+      </div>
+    </section>
+
+  </div>
+
+
+  <!-- ===== IMPACT COUNTERS ===== -->
+<section id="impact" class="stats-section px-6">
+  <div class="stats-bar">
+
+    <div class="stat">
+      <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+      <div>
+        <p class="stat-number">
+          <span class="counter" data-target="2.4" data-decimals="1" data-suffix="M+">2.4M+</span>
+        </p>
+        <p class="stat-label">Beneficiaries</p>
+      </div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon"><i class="fa-solid fa-heart"></i></div>
+      <div>
+        <p class="stat-number">
+          <span class="counter" data-target="3.5" data-decimals="1" data-suffix="M+">3.5M+</span>
+        </p>
+        <p class="stat-label">Volunteers</p>
+      </div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon"><i class="fa-solid fa-earth-africa"></i></div>
+      <div>
+        <p class="stat-number">
+          <span class="counter" data-target="5.3" data-decimals="1" data-suffix="M+">5.3M+</span>
+        </p>
+        <p class="stat-label">Communities Reached</p>
+      </div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+      <div>
+        <p class="stat-number">
+          <span class="counter" data-target="4.6" data-decimals="1" data-suffix="M+">4.6M+</span>
+        </p>
+        <p class="stat-label">Projects</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ===== ABOUT US ===== -->
+<section id="about" class="about px-6">
+
+  <!-- Left: image collage -->
+  <div class="about-images">
+    <span class="dot dot-orange"></span>
+    <span class="dot dot-green"></span>
+
+    <img src="/images/about-1.jpg" alt="Child smiling" class="about-img about-big">
+    <img src="/images/about-2.jpg" alt="Group of children" class="about-img about-small-1">
+    <img src="/images/about-3.jpg" alt="Two children" class="about-img about-small-2">
+  </div>
+
+  <!-- Right: text -->
+  <div>
+    <p class="text-sm font-semibold tracking-widest uppercase text-leaf">About Us</p>
+
+    <h2 class="about-title font-serif font-bold mt-2">
+      Empowering Communities. Inspiring Change.
+    </h2>
+
+    <p class="mt-4 text-ink/80">
+      This is dummy text. Replace it with a short statement about
+      BBK Foundation, who you are and why you do this work.
+    </p>
+
+    <!-- Core values -->
+    <ul class="mt-6 flex flex-col gap-3">
+      <li class="flex items-center gap-3">
+        <span class="check"><i class="fa-solid fa-check"></i></span> Core value one
+      </li>
+      <li class="flex items-center gap-3">
+        <span class="check"><i class="fa-solid fa-check"></i></span> Core value two
+      </li>
+      <li class="flex items-center gap-3">
+        <span class="check"><i class="fa-solid fa-check"></i></span> Core value three
+      </li>
+      <li class="flex items-center gap-3">
+        <span class="check"><i class="fa-solid fa-check"></i></span> Core value four
+      </li>
+    </ul>
+
+    <div class="mt-8">
+  <a href="about.html" class="btn btn-solid">Read More</a>
+</div>
+  </div>
+
+</section>
+
+
+<!-- ===== OUR PROJECTS ===== -->
+<section id="projects" class="projects px-6">
+
+  <div class="text-center max-w-2xl mx-auto">
+    <h2 class="section-title font-serif font-bold">Our Projects</h2>
+    <p class="mt-3 text-ink/80">
+      This is dummy text. Replace it with one short line about the work you do.
+    </p>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- Project card 1 -->
+    <article class="project-card">
+      <img src="/images/project-1.jpg" alt="Project 1 photo">
+      <div class="project-body">
+        <h3 class="font-serif text-xl font-bold">Project Title One</h3>
+        <p class="project-location"><i class="fa-solid fa-location-dot"></i> Location, Nigeria</p>
+        <p class="mt-3 text-ink/80">Dummy text. A brief statement about this project.</p>
+        <a href="project-1.html" class="btn btn-solid project-btn">Read More</a>
+      </div>
+    </article>
+
+    <!-- Project card 2 -->
+    <article class="project-card">
+      <img src="/images/project-2.jpg" alt="Project 2 photo">
+      <div class="project-body">
+        <h3 class="font-serif text-xl font-bold">Project Title Two</h3>
+        <p class="project-location"><i class="fa-solid fa-location-dot"></i> Location, Nigeria</p>
+        <p class="mt-3 text-ink/80">Dummy text. A brief statement about this project.</p>
+        <a href="project-2.html" class="btn btn-solid project-btn">Read More</a>
+      </div>
+    </article>
+
+    <!-- Project card 3 -->
+    <article class="project-card">
+      <img src="/images/project-3.jpg" alt="Project 3 photo">
+      <div class="project-body">
+        <h3 class="font-serif text-xl font-bold">Project Title Three</h3>
+        <p class="project-location"><i class="fa-solid fa-location-dot"></i> Location, Nigeria</p>
+        <p class="mt-3 text-ink/80">Dummy text. A brief statement about this project.</p>
+        <a href="project-3.html" class="btn btn-solid project-btn">Read More</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ===== OUR TEAM ===== -->
+<section id="team" class="team px-6">
+
+  <div class="text-center">
+    <h2 class="section-title font-serif font-bold">Our Team</h2>
+    <div class="title-line"></div>
+  </div>
+
+  <div class="team-grid">
+
+    <!-- Volunteer call box -->
+    <div id="volunteer" class="join-box">
+      <p class="text-xs font-semibold tracking-widest uppercase text-leaf">Join the team</p>
+      <h3 class="font-serif text-2xl font-bold leading-tight">
+        Want to join our team and make a difference?
+      </h3>
+      <p class="text-ink/80">
+        Dummy text. Write a short call for volunteers here.
+      </p>
+      <a href="contact.html" class="btn btn-solid">Volunteer</a>
+    </div>
+
+    <!-- Member 1 -->
+    <article class="member">
+      <img src="/images/team-1.jpg" alt="Team member 1" class="member-photo">
+      <h3 class="font-serif text-lg font-bold mt-4">Full Name</h3>
+      <p class="text-sm text-leaf">Position</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </article>
+
+    <!-- Member 2 -->
+    <article class="member">
+      <img src="/images/team-2.jpg" alt="Team member 2" class="member-photo">
+      <h3 class="font-serif text-lg font-bold mt-4">Full Name</h3>
+      <p class="text-sm text-leaf">Position</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </article>
+
+    <!-- Member 3 -->
+    <article class="member">
+      <img src="/images/team-3.jpg" alt="Team member 3" class="member-photo">
+      <h3 class="font-serif text-lg font-bold mt-4">Full Name</h3>
+      <p class="text-sm text-leaf">Position</p>
+      <div class="socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ===== SUCCESS STORIES ===== -->
+<section id="stories" class="stories px-6">
+
+  <div class="text-center">
+    <p class="text-sm font-semibold tracking-widest uppercase text-leaf">Success Stories</p>
+    <h2 class="section-title font-serif font-bold mt-2">What Our People Say</h2>
+    <div class="title-line"></div>
+  </div>
+
+  <div class="stories-grid">
+
+    <!-- Story 1 -->
+    <article class="story-card story-1">
+      <img src="/images/story-1.jpg" alt="Photo of Full Name" class="story-photo">
+      <h3 class="font-serif text-lg font-bold">Full Name</h3>
+      <p class="text-sm text-leaf">Course Name</p>
+      <i class="fa-solid fa-quote-right text-leaf mt-3"></i>
+      <p class="story-text">Dummy text. Write a short success story here, in two or three sentences.</p>
+      <a href="impact.html" class="story-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+
+    <!-- Story 2 -->
+    <article class="story-card story-2">
+      <img src="/images/story-2.jpg" alt="Photo of Full Name" class="story-photo">
+      <h3 class="font-serif text-lg font-bold">Full Name</h3>
+      <p class="text-sm text-leaf">Course Name</p>
+      <i class="fa-solid fa-quote-right text-leaf mt-3"></i>
+      <p class="story-text">Dummy text. Write a short success story here, in two or three sentences.</p>
+      <a href="impact.html" class="story-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+
+    <!-- Story 3 -->
+    <article class="story-card story-3">
+      <img src="/images/story-3.jpg" alt="Photo of Full Name" class="story-photo">
+      <h3 class="font-serif text-lg font-bold">Full Name</h3>
+      <p class="text-sm text-leaf">Course Name</p>
+      <i class="fa-solid fa-quote-right text-leaf mt-3"></i>
+      <p class="story-text">Dummy text. Write a short success story here, in two or three sentences.</p>
+      <a href="impact.html" class="story-link">Read More <i class="fa-solid fa-arrow-right"></i></a>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ===== DONATE ===== -->
+<section id="donate" class="donate px-6">
+
+  <!-- Text side -->
+  <div>
+    <h2 class="section-title font-serif font-bold">Donate and Help Change Lives</h2>
+    <p class="mt-4 text-ink/80">
+      Dummy text. Write a short message here about how a donation
+      helps your projects and the people you support.
+    </p>
+    <a href="donate.html" class="btn btn-solid mt-6">Donate Now</a>
+  </div>
+
+  <!-- Image side: change the file name to use your picture -->
+  <div>
+    <img src="/images/donate.jpg" alt="People being helped by BBK Foundation" class="donate-img">
+  </div>
+
+</section>
+
+
+<!-- ===== LATEST UPDATES (BLOG) ===== -->
+<section id="updates" class="updates px-6">
+
+  <div class="text-center">
+    <p class="text-sm font-semibold tracking-widest uppercase text-leaf">Our Blog</p>
+    <h2 class="section-title font-serif font-bold mt-2">Latest Updates</h2>
+    <div class="title-line"></div>
+  </div>
+
+  <div class="updates-grid">
+
+    <!-- News -->
+    <article class="update-card">
+      <div class="stat-icon"><i class="fa-solid fa-newspaper"></i></div>
+      <h3 class="font-serif text-xl font-bold">News and Updates</h3>
+      <p class="text-ink/80">Dummy text. A short statement about the latest news from BBK Foundation.</p>
+      <a href="news.html" class="btn btn-outline update-btn">Read More</a>
+    </article>
+
+    <!-- Events -->
+    <article class="update-card">
+      <div class="stat-icon"><i class="fa-solid fa-calendar-days"></i></div>
+      <h3 class="font-serif text-xl font-bold">Events</h3>
+      <p class="text-ink/80">Dummy text. A short statement about our upcoming events.</p>
+      <a href="events.html" class="btn btn-outline update-btn">Read More</a>
+    </article>
+
+    <!-- Announcement -->
+    <article class="update-card">
+      <div class="stat-icon"><i class="fa-solid fa-bullhorn"></i></div>
+      <h3 class="font-serif text-xl font-bold">Announcements</h3>
+      <p class="text-ink/80">Dummy text. A short statement about our important announcements.</p>
+      <a href="announcements.html" class="btn btn-outline update-btn">Read More</a>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <!-- Column 1: logo, statement, socials -->
+    <div>
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="/images/logo.png" alt="BBK Foundation logo" class="logo">
+        <span class="font-serif text-xl font-bold">BBK Foundation</span>
+      </a>
+      <p class="mt-4 footer-text">
+        Dummy text. Write a brief statement about BBK Foundation here.
+      </p>
+      <div class="socials footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: quick links -->
+    <div>
+      <h3 class="footer-title font-serif text-lg font-bold mb-4">Quick Links</h3>
+      <ul class="footer-list">
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="news.html">News</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: support -->
+    <div>
+      <h3 class="footer-title font-serif text-lg font-bold mb-4">Support</h3>
+      <ul class="footer-list">
+        <li><a href="index.html#donate">Donate Now</a></li>
+        <li><a href="index.html#volunteer">Volunteer</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: contact -->
+    <div>
+      <h3 class="footer-title font-serif text-lg font-bold mb-4">Contact</h3>
+      <ul class="footer-list">
+        <li class="footer-contact"><i class="fa-solid fa-location-dot"></i> Your address, City, Nigeria</li>
+        <li class="footer-contact"><i class="fa-solid fa-phone"></i> +234 000 000 0000</li>
+        <li class="footer-contact"><i class="fa-solid fa-envelope"></i> info@yourdomain.org</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Copyright bar -->
+  <div class="footer-bottom">
+    &copy; <span id="year">2026</span> BBK Foundation. All rights reserved.
+  </div>
+
+</footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
