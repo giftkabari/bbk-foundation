@@ -454,6 +454,17 @@
 }
 
 
+.story { background: #CFE0CD; color: #1f2b16; }
+.identity { background: #CFE0CD; color: #1f2b16; }
+.section-title { width: fit-content; padding-bottom: 8px; border-bottom: 2px solid #496526; }
+.btn-green { background: #496526; color: #fff; transition: background 0.3s; }
+.btn-green:hover { background: #374d1c; }
+.story-img { border-radius: 18px; }
+.values-bar { background: #496526; color: #fff; }
+.info-card { background: #fff; box-shadow: 0 10px 30px rgba(73, 101, 38, 0.12); }
+.divider { border-top: 1px solid #496526; padding-top: 24px; }
+
+
 /* ----- Footer: ONE column on phones ----- */
 .footer {
   position: relative;
@@ -526,6 +537,9 @@
   color: rgba(255, 255, 255, 0.8);
 }
 
+
+
+
 /* ========== TABLET: 768px and wider ========== */
 @media (min-width: 768px) {
   .desktop-nav {
@@ -564,6 +578,16 @@
   .donate-img {
     height: 20rem;
   }
+
+
+  @media (min-width: 768px) {
+  .divider {
+    border-top: 0;
+    border-left: 1px solid #496526;
+    padding-top: 0;
+    padding-left: 32px;
+  }
+}
 
 /* ========== DESKTOP: 1024px and wider ========== */
 @media (min-width: 1024px) {
@@ -662,3 +686,14 @@
     grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
     gap: 3rem;
   }
+
+
+  @media (min-width: 1024px) {
+  .info-card {
+    padding-left: 56px;
+    padding-right: 56px;
+  }
+  .divider {
+    padding-left: 48px;
+  }
+}
