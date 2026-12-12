@@ -746,6 +746,46 @@
 }
 
 
+/* ----- Impact ----- */
+.difference { background: #CFE0CD; color: #1f2b16; }
+.difference-img { border-radius: 24px; }
+.stories { background: #CFE0CD; color: #1f2b16; }
+.section-title { width: fit-content; padding-bottom: 8px; border-bottom: 2px solid #496526; }
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(73, 101, 38, 0.12);
+  animation: fadeUp 0.5s ease;
+}
+
+.story-card.extra { display: none; }
+.story-card.extra.show { display: flex; }
+
+.quote-mark { font-family: Georgia, serif; font-size: 48px; line-height: 1; color: #496526; }
+.story-footer { border-top: 1px solid #CFE0CD; margin-top: 20px; padding-top: 16px; }
+.avatar { width: 48px; height: 48px; border-radius: 9999px; object-fit: cover; border: 2px solid #496526; }
+
+.btn-green { background: #496526; color: #fff; transition: background 0.3s; }
+.btn-green:hover { background: #374d1c; }
+
+.cta { background: #CFE0CD; color: #1f2b16; }
+.btn-light { background: #496526; color: #fff; transition: opacity 0.3s; }
+.btn-light:hover { opacity: 0.85; }
+.btn-outline { border: 2px solid #496526; color: #496526; transition: all 0.3s; }
+.btn-outline:hover { background: #496526; color: #fff; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+
+
+
 
 /* ----- Footer: ONE column on phones ----- */
 .footer {
@@ -874,6 +914,10 @@
   }
 }
 
+@media (min-width: 768px) {
+  .story-card { padding: 28px; }
+}
+
 /* ========== DESKTOP: 1024px and wider ========== */
 @media (min-width: 1024px) {
   .desktop-nav {
@@ -993,6 +1037,11 @@
   align-items: center;
 }
 .faq-img { height: 28rem; }
+
+
+@media (min-width: 1024px) {
+  .story-card { padding: 32px; }
+}
 
     /* Footer: 4 columns */
   .footer-grid {

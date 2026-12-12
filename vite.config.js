@@ -13,6 +13,7 @@ export default defineConfig({
         volunteer: resolve(__dirname, 'volunteer.html'),
         projects: resolve(__dirname, 'projects.html'),
         donate: resolve(__dirname, 'donate.html'),
+        impact: resolve(__dirname, 'impact.html'),
       },
     },
   },

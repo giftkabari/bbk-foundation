@@ -131,3 +131,12 @@ if (donationForm) {
     amountButtons.forEach((b) => b.classList.remove("active"));
   });
 }
+
+
+const button = document.getElementById('load-more');
+const extraCards = document.querySelectorAll('.story-card.extra');
+
+button.addEventListener('click', () => {
+  extraCards.forEach((card) => card.classList.add('show'));
+  button.remove();
+});
