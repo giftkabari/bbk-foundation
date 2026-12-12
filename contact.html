@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Contact | BBK Foundation</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="text-ink bg-sage">
+
+  <!-- Navbar and hero share ONE background colour -->
+  <div class="bg-sage pb-12">
+
+    <!-- ===== NAVBAR ===== -->
+    <header class="site-header px-6 py-5">
+
+      <a href="index.html">
+        <img src="assets/bbkimages/BBK Foundation Classic Logo.png" alt="BBK Foundation logo" class="logo">
+      </a>
+
+      <nav class="desktop-nav font-medium">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="impact.html">Impact</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+
+      <div class="desktop-buttons">
+        <a href="volunteer.html" class="btn btn-outline">Volunteer</a>
+        <a href="donate.html" class="btn btn-solid">Donate</a>
+      </div>
+
+      <button id="menu-btn" class="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <!-- Mobile menu -->
+    <div id="mobile-menu" class="mobile-menu px-6 pb-5 font-medium">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="impact.html" >Impact</a>
+      <a href="contact.html" class="active">Contact</a>
+      <div class="flex gap-3">
+        <a href="volunteer.html" class="btn btn-outline">Volunteer</a>
+        <a href="donate.html" class="btn btn-solid">Donate</a>
+      </div>
+    </div>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero px-6">
+
+      <div>
+        <h1 class="hero-title font-serif font-bold">
+         Contact
+        </h1>
+        <p class="mt-6 text-lg text-ink/80">
+          See how we turn digital skills, mentorship and innovation into real opportunities for young people.</p>
+        <div class="mt-8 flex flex-wrap gap-4">
+          <a href="#donate" class="btn btn-solid">Donate</a>
+          <a href="#volunteer" class="btn btn-outline">Volunteer</a>
+        </div>
+      </div>
+
+      <div>
+        <img src="assets/bbkimages/homehero.jpg" alt="BBK Foundation volunteers helping the community" class="hero-img">
+      </div>
+    </section>
+
+  </div>
+
+
+
+<!-- CONTACT FORM -->
+<section class="contact px-5 py-12 md:px-8 md:py-16 lg:px-12 lg:py-20">
+  <div class="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-2 lg:gap-16">
+
+    <div>
+      <p class="text-sm font-semibold uppercase tracking-widest contact-accent">Get in touch</p>
+      <h2 class="mt-3 text-3xl font-bold md:text-4xl">Have a question or feedback?</h2>
+      <p class="mt-4 leading-relaxed">
+        Write a short sentence inviting people to contact BBK Foundation.
+      </p>
+      <div class="accent-line mt-6"></div>
+    </div>
+
+    <form action="#" method="post" class="contact-card">
+      <div class="grid gap-4 md:grid-cols-2">
+        <div>
+          <label for="name" class="mb-1 block text-sm font-semibold">Name <span>*</span></label>
+          <input id="name" name="name" type="text" placeholder="Name" required class="field">
+        </div>
+        <div>
+          <label for="company" class="mb-1 block text-sm font-semibold">Company</label>
+          <input id="company" name="company" type="text" placeholder="Company" class="field">
+        </div>
+        <div>
+          <label for="email" class="mb-1 block text-sm font-semibold">Email <span>*</span></label>
+          <input id="email" name="email" type="email" placeholder="Email" required class="field">
+        </div>
+        <div>
+          <label for="phone" class="mb-1 block text-sm font-semibold">Phone</label>
+          <input id="phone" name="phone" type="tel" placeholder="Phone" class="field">
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <label for="subject" class="mb-1 block text-sm font-semibold">Subject <span>*</span></label>
+        <input id="subject" name="subject" type="text" placeholder="Subject" required class="field">
+      </div>
+
+      <div class="mt-4">
+        <label for="message" class="mb-1 block text-sm font-semibold">Message</label>
+        <textarea id="message" name="message" rows="4" placeholder="Message" class="field"></textarea>
+      </div>
+
+      <button type="submit" class="btn-green mt-6 w-full rounded-full px-6 py-3 font-semibold">
+        Submit
+      </button>
+    </form>
+  </div>
+</section>
+
+<!-- LOCATION -->
+<section class="location grid md:grid-cols-2">
+  <div class="map-wrap">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31805.57408006242!2d6.9798035754364145!3d4.822037588516812!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1069ce7db63456d3%3A0xf5c1960e9dfe3695!2sNew%20GRA%2C%20Port%20Harcourt%2C%20Rivers!5e0!3m2!1sen!2sng!4v1797108820920!5m2!1sen!2sng"
+        title="BBK Foundation location"
+        allowfullscreen
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+
+  <div class="help flex flex-col justify-center px-5 py-12 md:px-10 lg:px-16">
+    <p class="text-sm font-semibold uppercase tracking-widest contact-accent">Location</p>
+    <h2 class="mt-3 text-3xl font-bold">We're here to help.</h2>
+    <p class="mt-4 leading-relaxed">Write a short line about visiting or contacting you.</p>
+
+    <ul class="mt-6 space-y-3 text-sm md:text-base">
+      <li class="flex items-start gap-3"><span aria-hidden="true">📍</span><span>Your office address here</span></li>
+      <li class="flex items-start gap-3"><span aria-hidden="true">✉️</span><span>your-email@example.com</span></li>
+      <li class="flex items-start gap-3"><span aria-hidden="true">📞</span><span>+234 000 000 0000</span></li>
+    </ul>
+  </div>
+</section>
+
+
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <!-- Column 1: logo, statement, socials -->
+    <div>
+      <a href="index.html" class="flex items-center gap-3">
+        <img src="assets/bbkimages/BBK Foundation Classic Logo.png" alt="BBK Foundation logo" class="logo">
+        <span class="font-serif text-xl font-bold">BBK Foundation</span>
+      </a>
+      <p class="mt-4 footer-text">
+        Empowering young people with digital skills and opportunities to build brighter futures and thriving communities.
+      </p>
+      <div class="socials footer-socials">
+        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      </div>
+    </div>
+
+    <!-- Column 2: quick links -->
+    <div>
+      <h3 class="footer-title font-serif text-lg font-bold mb-4">Quick Links</h3>
+      <ul class="footer-list">
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="impact.html">Impact</a></li>
+        <li><a href="news.html">News</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: support -->
+    <div>
+      <h3 class="footer-title font-serif text-lg font-bold mb-4">Support</h3>
+      <ul class="footer-list">
+        <li><a href="index.html#donate">Donate Now</a></li>
+        <li><a href="index.html#volunteer">Volunteer</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: contact -->
+    <div>
+      <h3 class="footer-title font-serif text-lg font-bold mb-4">Contact</h3>
+      <ul class="footer-list">
+        <li class="footer-contact"><i class="fa-solid fa-location-dot"></i> Rivers State, Nigeria</li>
+        <li class="footer-contact"><i class="fa-solid fa-phone"></i> +234 812 345 6789</li>
+        <li class="footer-contact"><i class="fa-solid fa-envelope"></i> bbkfoundation@gmail.com</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <!-- Copyright bar -->
+  <div class="footer-bottom">
+    &copy; <span id="year">2026</span> BBK Foundation. All rights reserved.
+  </div>
+
+</footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
