@@ -14,6 +14,7 @@ export default defineConfig({
         projects: resolve(__dirname, 'projects.html'),
         donate: resolve(__dirname, 'donate.html'),
         impact: resolve(__dirname, 'impact.html'),
+        contact: resolve(__dirname, 'contact.html'),
       },
     },
   },
