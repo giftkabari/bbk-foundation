@@ -334,6 +334,8 @@
   gap: 4.5rem;
 }
 
+
+
 .story-card {
   position: relative;               /* lets the photo be placed on the card */
   background-color: white;
@@ -649,7 +651,7 @@
   .member {
     max-width: none;
   }
-}
+
 
   /* Success Stories: 3 cards, staggered */
   .stories-grid {
@@ -687,7 +689,7 @@
     gap: 3rem;
   }
 
-
+}
   @media (min-width: 1024px) {
   .info-card {
     padding-left: 56px;
@@ -696,4 +698,4 @@
   .divider {
     padding-left: 48px;
   }
-}
+  }
