@@ -100,3 +100,34 @@ if (loadMoreBtn) {
     loadMoreBtn.style.display = "none";
   });
 }
+
+// Donation page: amount buttons and form
+const amountInput = document.getElementById("amount");
+const amountButtons = document.querySelectorAll(".amount-btn");
+const donationForm = document.getElementById("donation-form");
+
+if (amountInput) {
+  // clicking a button fills the amount box and highlights the button
+  amountButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      amountButtons.forEach((b) => b.classList.remove("active"));
+      button.classList.add("active");
+      amountInput.value = button.dataset.amount;
+    });
+  });
+
+  // typing your own amount removes the highlight
+  amountInput.addEventListener("input", () => {
+    amountButtons.forEach((b) => b.classList.remove("active"));
+  });
+}
+
+if (donationForm) {
+  donationForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.getElementById("donation-note").textContent =
+      "Thank you for your generosity!";
+    donationForm.reset();
+    amountButtons.forEach((b) => b.classList.remove("active"));
+  });
+}
