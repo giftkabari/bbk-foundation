@@ -73,3 +73,70 @@ counters.forEach(function (counter) {
 // ===== Footer year =====
 // Puts the current year in the copyright line automatically
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Volunteer form: show a thank-you message
+const volunteerForm = document.getElementById("volunteer-form");
+
+if (volunteerForm) {
+  volunteerForm.addEventListener("submit", (e) => {
+    e.preventDefault(); // stop the page from reloading
+    document.getElementById("form-note").textContent =
+      "Thank you! We will contact you soon.";
+    volunteerForm.reset();
+  });
+}
+
+
+// Projects gallery: Load More button
+const loadMoreBtn = document.getElementById("load-more");
+
+if (loadMoreBtn) {
+  loadMoreBtn.addEventListener("click", () => {
+    // show the 4 hidden images
+    document.querySelectorAll(".gallery-extra").forEach((item) => {
+      item.classList.add("show");
+    });
+    // all images are showing now, so hide the button
+    loadMoreBtn.style.display = "none";
+  });
+}
+
+// Donation page: amount buttons and form
+const amountInput = document.getElementById("amount");
+const amountButtons = document.querySelectorAll(".amount-btn");
+const donationForm = document.getElementById("donation-form");
+
+if (amountInput) {
+  // clicking a button fills the amount box and highlights the button
+  amountButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      amountButtons.forEach((b) => b.classList.remove("active"));
+      button.classList.add("active");
+      amountInput.value = button.dataset.amount;
+    });
+  });
+
+  // typing your own amount removes the highlight
+  amountInput.addEventListener("input", () => {
+    amountButtons.forEach((b) => b.classList.remove("active"));
+  });
+}
+
+if (donationForm) {
+  donationForm.addEventListener("submit", (e) => {
+    e.preventDefault();
+    document.getElementById("donation-note").textContent =
+      "Thank you for your generosity!";
+    donationForm.reset();
+    amountButtons.forEach((b) => b.classList.remove("active"));
+  });
+}
+
+
+const button = document.getElementById('load-more');
+const extraCards = document.querySelectorAll('.story-card.extra');
+
+button.addEventListener('click', () => {
+  extraCards.forEach((card) => card.classList.add('show'));
+  button.remove();
+});

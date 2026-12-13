@@ -10,7 +10,14 @@ export default defineConfig({
       input: {
         main: resolve(__dirname, 'index.html'),
         about: resolve(__dirname, 'about.html'),
+        volunteer: resolve(__dirname, 'volunteer.html'),
+        projects: resolve(__dirname, 'projects.html'),
+        donate: resolve(__dirname, 'donate.html'),
+        impact: resolve(__dirname, 'impact.html'),
+        contact: resolve(__dirname, 'contact.html'),
       },
     },
   },
 })
+
+
