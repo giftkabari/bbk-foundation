@@ -85,3 +85,18 @@ if (volunteerForm) {
     volunteerForm.reset();
   });
 }
+
+
+// Projects gallery: Load More button
+const loadMoreBtn = document.getElementById("load-more");
+
+if (loadMoreBtn) {
+  loadMoreBtn.addEventListener("click", () => {
+    // show the 4 hidden images
+    document.querySelectorAll(".gallery-extra").forEach((item) => {
+      item.classList.add("show");
+    });
+    // all images are showing now, so hide the button
+    loadMoreBtn.style.display = "none";
+  });
+}
