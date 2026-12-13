@@ -73,3 +73,15 @@ counters.forEach(function (counter) {
 // ===== Footer year =====
 // Puts the current year in the copyright line automatically
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Volunteer form: show a thank-you message
+const volunteerForm = document.getElementById("volunteer-form");
+
+if (volunteerForm) {
+  volunteerForm.addEventListener("submit", (e) => {
+    e.preventDefault(); // stop the page from reloading
+    document.getElementById("form-note").textContent =
+      "Thank you! We will contact you soon.";
+    volunteerForm.reset();
+  });
+}

@@ -467,6 +467,114 @@
 .divider { border-top: 1px solid #496526; padding-top: 24px; }
 
 
+/* ----- Volunteer page ----- */
+.stats-section.stats-flat { margin-top: 0; }
+
+.register {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 4rem 1.5rem;
+}
+
+.register-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 3rem;
+}
+
+.register-intro,
+.register-statement {
+  line-height: 1.8;
+  margin-top: 1rem;
+}
+
+.register-images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.register-images img {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  border: 4px solid white;
+  border-radius: 1.5rem;
+  box-shadow: 0 10px 25px rgba(73, 101, 38, 0.2);
+}
+
+.register-contact {
+  list-style: none;
+  padding: 0;
+  margin: 1.5rem 0 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.register-contact li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.register-contact .stat-icon {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.volunteer-form {
+  display: grid;
+  gap: 1rem;
+  padding: 1.75rem;
+  background: white;
+  border-radius: 2rem;
+  box-shadow: 0 10px 30px rgba(73, 101, 38, 0.15);
+}
+
+.form-title {
+  font-size: 1.5rem;
+  color: var(--color-leaf);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+
+.volunteer-form input,
+.volunteer-form textarea {
+  width: 100%;
+  padding: 0.9rem 1.25rem;
+  font: inherit;
+  color: var(--color-ink);
+  background: white;
+  border: 2px solid var(--color-sage);
+  border-radius: 9999px;
+}
+
+.volunteer-form textarea {
+  border-radius: 1.5rem;
+  resize: vertical;
+}
+
+.volunteer-form input:focus,
+.volunteer-form textarea:focus {
+  outline: none;
+  border-color: var(--color-leaf);
+}
+
+.volunteer-form .btn {
+  justify-self: start;
+  cursor: pointer;
+}
+
+.form-note {
+  color: var(--color-leaf);
+  font-weight: 700;
+}
+
 /* ----- Footer: ONE column on phones ----- */
 .footer {
   position: relative;
@@ -682,6 +790,17 @@
     gap: 2rem;
   }
 
+  .register-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4rem;
+  align-items: start;
+}
+
+.form-row {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.register-images img { height: 14rem; }
 
     /* Footer: 4 columns */
   .footer-grid {
